@@ -14,7 +14,8 @@
 # You should have received a copy of the GNU General Public License
 # along with this program.  If not, see <https://www.gnu.org/licenses/>.
 #
-# from .combine_node import CombineTextLines   # Import combine text line class
+
+from .combine_node import CombineTextLines   # Import combine text line class
 
 # Class and name mappings
 NODE_CLASS_MAPPINGS = {
