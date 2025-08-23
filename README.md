@@ -15,7 +15,6 @@ To install Text Line Combine in addition to an existing installation of ComfyUI,
 The node appears in the category Text. And is called Text Line Combine
 
 ## Usage
--
 A picture says more than a thousand words.
 
 ![Explanation](./img/textlinecombine_explanation.jpg)
@@ -26,6 +25,7 @@ You can find an example workflow in the example_workflows folder. Or you can dow
 ![Explanation](./example_workflows/text_line_combine_exampleworkflow.png)
 
 The png image is the workflow. Right click, save target as ...
+
 
 
 
