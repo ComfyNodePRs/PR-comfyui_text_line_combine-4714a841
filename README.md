@@ -23,9 +23,10 @@ A picture says more than a thousand words.
 ## Example Workflow
 You can find an example workflow in the example_workflows folder. Or you can download it here.
 
-![Explanation](./example_workflows/auto_prompt_schedule_example_workflow.png)
+![Explanation](./example_workflows/text_line_combine_exampleworkflow.png)
 
 The png image is the workflow. Right click, save target as ...
+
 
 
 
