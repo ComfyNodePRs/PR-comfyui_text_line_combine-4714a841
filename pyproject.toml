@@ -1,0 +1,14 @@
+[project]
+name = "ComfyUI Text Line Combine"
+description = "Combines texts line by line to a single text"
+version = "1.0.0"
+license = "LICENSE"
+
+[project.urls]
+Repository = "https://github.com/ReinerBforartists/comfyui_text_line_combine"
+#  Used by Comfy Registry https://comfyregistry.org
+
+[tool.comfy]
+PublisherId = "ReinerBforartists"
+DisplayName = "ComfyUI_Text_Line_Combine"
+Icon = ""
